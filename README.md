@@ -1,4 +1,4 @@
-# webs_requests
+# web_requests
 check webs status code and endpoint
 
 ---
@@ -32,7 +32,7 @@ python3 web_response.py --url http://github.com --headers -o response.txt
 
 cat response.txt
 
-
+-http://github.com- [200]
 HEADERS: Date: Wed, 23 Dec 2026 20:44:22 GMT
 HEADERS: Content-Type: text/html; charset=utf-8
 HEADERS: Vary: X-PJAX, X-PJAX-Container, Turbo-Visit, Turbo-Frame, X-Requested-With, X-GitHub-Client-Version, Accept-Language, Accept, Sec-Fetch-Site,Accept-Encoding, Accept, X-Requested-With
