@@ -2,7 +2,7 @@
 check webs status code and endpoint
 
 ---
-## pygobuster
+## pybuster
 For checking webs endpoints, is like a gobuster but better because I created it, you have to enter the url `--url`, the path `-w`, you can add a verbose `-v` and
 you can keep all important data in an archive `-o` ex: 
 
